@@ -10,6 +10,10 @@ This repository contains the configuration to self-host n8n using Docker Compose
 ## Setup
 
 1.  **Configure Environment Variables**:
+    Copy the example environment file to `.env`:
+    ```bash
+    cp .env.example .env
+    ```
     Open the `.env` file and update the following variables with your own values:
     - `DOMAIN_NAME`: Your domain (e.g., `example.com`)
     - `SUBDOMAIN`: Your subdomain (e.g., `n8n`)
